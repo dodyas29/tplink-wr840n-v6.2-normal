@@ -11,6 +11,9 @@ port berfungsi normal: WAN di port 0, LAN 1–4 di port 1–4.
 - Kernel: `5.4.72`, libc: musl `1.1.24`, arsitektur: `mipsel_24kc`
 - Flash: 4MB; image sudah termasuk LuCI (tidak memakai build 24.10 yang
   terlalu besar untuk flash 4MB).
+- Perbaikan firmware: default network/wireless di-bake dengan benar, IPv6/ULA
+  dimatikan, generator ULA dinonaktifkan, dan override MAC WAN invalid
+  (`macaddr ':'`) dihapus.
 - Checksum: lihat `firmware/sha256sums.txt`.
 
 ## Peta Port dan VLAN
