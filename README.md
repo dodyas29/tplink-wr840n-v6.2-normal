@@ -14,6 +14,8 @@ port berfungsi normal: WAN di port 0, LAN 1–4 di port 1–4.
 - Perbaikan firmware: default network/wireless di-bake dengan benar, IPv6/ULA
   dimatikan, generator ULA dinonaktifkan, dan override MAC WAN invalid
   (`macaddr ':'`) dihapus.
+- LED WAN: `orange:wan` di-bake kedip 500ms saat port WAN (port 0) tidak ada
+  link, via `/etc/init.d/wan-led` + `S97wan-led`; LED hijau tetap mengikuti link.
 - Checksum: lihat `firmware/sha256sums.txt`.
 
 ## Peta Port dan VLAN
